@@ -1,0 +1,92 @@
+[
+ {
+  "claim": "H_MP (DeltaM = -0.20 mag at z_t = 0.01) is strongly disfavored by Pantheon+SH0ES under the pre-specified rule: primary dchi2_MP = 20.4 (p = 6.4e-6, log10 LR/BF H_MP vs no step = -4.2); dchi2_MP > 3.84 in every pre-specified PV/covariance variant (min 6.79 at PV-b1 sigma_v = 350, p = 0.009).",
+  "evidence": "results.json: primary_zt_0.01, variants_zt_0.01_prespecified, decision_under_prespec; fig1B, fig3A",
+  "scope_limits": "Pantheon+SH0ES only; sharp step; Gaussian PV in magnitude space; Cepheid distances assumed unaffected by the step; PV-b1/b2 weaken it to 2.6-3.2 sigma; volume-prior bias correction strengthens it (24.4).",
+  "status": "numerical"
+ },
+ {
+  "claim": "Data-preferred step at z_t = 0.01: DeltaM = -0.036 +- 0.036 mag, 95% CI [-0.107, +0.035]; consistent with zero (dchi2_null = 1.0). Range over PV/covariance variants: -0.079 to +0.009.",
+  "evidence": "results.json primary_zt_0.01, variants; fig1, fig3A",
+  "scope_limits": "Om profiled; S2 split (all calibrators below z_t); cz > 1000 km/s.",
+  "status": "numerical"
+ },
+ {
+  "claim": "At z_t = 0.01 the step is identified by the Cepheid-host Hubble diagram (56% of the estimator variance) and 43 z < 0.01 SN light curves (33 SNe; 36%); calibrators above z_t alone give sigma = 0.087 mag. Peculiar velocities are 69% of the variance; a +100 km/s coherent outflow below z_t shifts DeltaM by -0.090 mag.",
+  "evidence": "results.json identifiability_primary",
+  "scope_limits": "GLS weight decomposition at fixed Om; linear response.",
+  "status": "numerical"
+ },
+ {
+  "claim": "No step detected on the pre-specified z_t grid [0.004, 0.03] for the primary PV treatment: best z_t = 0.013, DeltaM = -0.065 +- 0.030, local p = 0.032, look-elsewhere global p = 0.117 (one-sided) / 0.233 (two-sided), 20000 null simulations from the full covariance.",
+  "evidence": "results.json scan_prespecified; fig2",
+  "scope_limits": "Gaussian null at fixed Om; S2 split.",
+  "status": "numerical"
+ },
+ {
+  "claim": "The pre-specified PV-b1 (zCMB, sigma_v = 250) scan gives global p = 0.023 (one-sided), a 'hint' by the pre-specified rule, but its errors fail the random-split check (rms z = 1.27); at the error-calibrated sigma_v = 350 (rms z = 1.06) global p = 0.067.",
+  "evidence": "results.json scan_prespecified, post_hoc.scan_PV-b1_sigv350_calibrated, post_hoc.b1_random_split_rms_by_sigv",
+  "scope_limits": "the calibration step was applied post hoc to b1 (the pre-specified rule targets the primary).",
+  "status": "numerical"
+ },
+ {
+  "claim": "Post hoc: with the 2MRS reconstruction (PV-c) the scan peaks at z_t = 0.013 with DeltaM = -0.092 +- 0.030 (global p = 0.012 one-sided; z = -2.64 after the volume-prior bias correction); with linear-theory correlated PV errors (PV-b2) global p = 0.33.",
+  "evidence": "results.json post_hoc.scan_PV-c_2MRS, post_hoc.scan_PV-b2, post_hoc.vol_bias_at_best_zt; fig2",
+  "scope_limits": "not pre-specified; PV-model dependent; the amplitude is half of H_MP and the location is near the z_t = 0.0126 found on z > 0.01 data by arXiv:2612.12937.",
+  "status": "suggestive"
+ },
+ {
+  "claim": "Inverse ladder (DESI DR2 BAO + Pantheon+ z > 0.01 + r_d = 147.09 +- 0.26 Mpc): M_B = -19.403 +- 0.013 (flat LCDM; H0 = 68.66 +- 0.47) and -19.416 +- 0.015 (flat w0waCDM). Offset from the Cepheid M_B (-19.244 +- 0.029): -0.158 +- 0.032 mag (LCDM; 4.9 sigma from 0, 1.3 sigma from -0.20) and -0.172 +- 0.033 (w0waCDM).",
+  "evidence": "results.json inverse_ladder; fig3B; chains in results/intermediate",
+  "scope_limits": "r_d fixed by a Planck LCDM prior; Gaussian BAO likelihood; offset error adds the two variances.",
+  "status": "numerical"
+ },
+ {
+  "claim": "Post hoc: imposing the inverse-ladder M_B on the SNe beyond z_t = 0.01 costs dchi2 = 7.0 (PV-a), 2.2 (PV-b1, sigma_v = 350), 5.3 (PV-b2), 6.3 (PV-c) in the local data (LCDM IL); the joint fit pulls DeltaM to -0.105 to -0.135 and the calibrator M_B to about -19.27 to -19.29.",
+  "evidence": "results.json post_hoc.inverse_ladder_imposed_on_step_fit",
+  "scope_limits": "F rows enter both the IL and the step fit (double counting, mainly in the Hubble-flow slope).",
+  "status": "numerical"
+ },
+ {
+  "claim": "The Pantheon+ STAT+SYS.cov rows are misordered within tied-zHD groups (69 rows in 30 groups); the repaired order passes the exact diagonal test for 1624/1624 non-calibrator rows (1559 as released), makes cov minus VPEC^2 positive definite (min eigenvalue +7.9e-4 vs -0.139) and lowers chi2 by 13.0 with H0 shift +0.01.",
+  "evidence": "code/cov_order.py, results/intermediate/cov_permutation.json, validate_pplus.json",
+  "scope_limits": "the permutation is inferred, not confirmed by the data owners; already reported upstream as DataRelease issue #17.",
+  "status": "numerical"
+ },
+ {
+  "claim": "Correlating PV errors of duplicate light curves and same-host or same-group SNe (independent in the published covariance) moves DeltaM(0.01) from +0.009 to -0.036 and dchi2_MP from 36.9 to 20.4.",
+  "evidence": "results.json variants ('cov repaired, published PV indep') vs primary; prespec amendment 1",
+  "scope_limits": "full correlation within a velocity key is an assumption.",
+  "status": "numerical"
+ },
+ {
+  "claim": "Second-order PV bias (volume prior on z < 0.1 SNe, truncation of hosts at cz > 1000 km/s) produces a spurious DeltaM = -0.015 mag at z_t = 0.01 in the H_MP direction; corrected DeltaM = -0.021, dchi2_MP = 24.4.",
+  "evidence": "results.json second_order_pv_bias",
+  "scope_limits": "analytic per-row bias for sigma_v = 250 km/s Gaussian velocities; no forward simulation of selection.",
+  "status": "numerical"
+ },
+ {
+  "claim": "Post hoc: the Cepheid-distance split at 20 Mpc (arXiv:2604.12587 direction) gives DeltaM = +0.081 +- 0.050 mag with the full covariance (C+F rows; 17 calibrator light curves below 20 Mpc); their +0.192 is disfavored at dchi2 = 5.0, and the look-elsewhere scan over d_t gives global p = 0.21.",
+  "evidence": "results.json post_hoc.calibrator_20Mpc_step_arXiv_2604.12587; code/run_extra3.py",
+  "scope_limits": "split on Cepheid distance, not on m_B + 19.253 as in the source paper; not pre-specified.",
+  "status": "suggestive"
+ },
+ {
+  "claim": "Robustness: leave-one-host-out range [-0.045, -0.019] (max shift 0.47 sigma, host of SN 2006bh); excluding M101, NGC 4424, NGC 4536: -0.038 +- 0.036; leave-one-survey-out (L rows) [-0.050, -0.025]; placebo steps at z_t = 0.05-0.4 have |z| <= 1.78; random-split rms z = 1.145.",
+  "evidence": "results.json leave_one_host_out, leave_one_survey_out_L, negative_controls",
+  "scope_limits": "PV-a only for the LOO runs (Om fixed).",
+  "status": "numerical"
+ },
+ {
+  "claim": "Post hoc: low-z SNe alone and the host Hubble diagram alone give DeltaM = +0.066 +- 0.057 and -0.089 +- 0.045 (PV-a), about 2 sigma apart; under PV-b2 they agree (+0.027 +- 0.094, -0.011 +- 0.067).",
+  "evidence": "results.json post_hoc.L_only_vs_H_only_by_PV",
+  "scope_limits": "shared C and F rows make the two estimates correlated; difference significance approximate.",
+  "status": "suggestive"
+ },
+ {
+  "claim": "Validation: R22 H0 = 73.04 +- 1.01 and M_B = -19.253 +- 0.029 reproduced from the SH0ES y/L/C matrices (published 73.04 +- 1.04, -19.253 +- 0.027); Pantheon+SH0ES fit as released: H0 = 73.53, Om = 0.332, M_B = -19.244 vs official chain 73.49 +- 1.08, 0.333 +- 0.019, -19.242.",
+  "evidence": "results.json validation",
+  "scope_limits": "H0 error quoted at fixed Om for our fit.",
+  "status": "numerical"
+ }
+]

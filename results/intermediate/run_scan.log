@@ -1,0 +1,4 @@
+a: best zt=0.0130 dM=-0.065+-0.030 local p=0.0316 | T2=4.62 p_glob=0.233 | T1=4.62 p_glob=0.117 | null T2 95%=7.97
+b1: best zt=0.0198 dM=-0.052+-0.018 local p=0.00492 | T2=7.91 p_glob=0.046 | T1=7.91 p_glob=0.023 | null T2 95%=7.74
+b2: best zt=0.0198 dM=-0.073+-0.038 local p=0.0591 | T2=3.56 p_glob=0.586 | T1=3.56 p_glob=0.334 | null T2 95%=8.87
+c: best zt=0.0130 dM=-0.092+-0.030 local p=0.0022 | T2=9.38 p_glob=0.023 | T1=9.38 p_glob=0.012 | null T2 95%=7.77

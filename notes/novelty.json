@@ -1,0 +1,45 @@
+{
+ "earlier_work": [
+  {
+   "ref": "arXiv:2102.06012 (Marra & Perivolaropoulos 2021)",
+   "what": "proposed H_MP: transition at z_t ~ 0.01 with DeltaM ~ -0.2"
+  },
+  {
+   "ref": "arXiv:2610.31181 (Dong et al. 2026)",
+   "what": "intercept tension of the Cepheid-host Hubble diagram vs SN ladder; Manticore PV reduces it (6.8 -> 3.9 sigma forward); leave-out of N4424, N4536, M101; volumetric bias 0.060 mag; no step amplitude or z_t test"
+  },
+  {
+   "ref": "arXiv:2604.12587 (Perivolaropoulos & Stamou 2026)",
+   "what": "calibrator step at 20 Mpc (brighter below; M< = -19.398, M> = -19.206), dchi2 = -19.7; no PV variants, no look-elsewhere correction"
+  },
+  {
+   "ref": "arXiv:2301.01024 (Perivolaropoulos & Skara 2023)",
+   "what": "20 Mpc step in Pantheon+, MC significance 94%; below 2 sigma without z < 0.01"
+  },
+  {
+   "ref": "arXiv:2612.12937 (Hu et al. 2026)",
+   "what": "look-elsewhere-calibrated step templates on zHD > 0.01 only; best z_t = 0.0126, A = -0.157, p_FWER = 0.126; could not exclude a -0.15 mag local step"
+  },
+  {
+   "ref": "arXiv:2607.08654 (Tiwari et al. 2026)",
+   "what": "distance-duality route for late-time H0 solutions; abstract only, no numbers used"
+  },
+  {
+   "ref": "PantheonPlusSH0ES/DataRelease issue #17",
+   "what": "covariance row-order problem in tied-zHD groups already reported"
+  }
+ ],
+ "what_this_adds": [
+  "Direct pre-registered test of H_MP at z_t = 0.01 with the z < 0.01 SNe and the Cepheid-host Hubble diagram (with Cepheid distance covariance) included: dchi2_MP = 20.4, DeltaM = -0.036 +- 0.036; 2612.12937 used only z > 0.01 and could not exclude -0.15.",
+  "Beyond 2610.31181: converts the host-intercept comparison into a step amplitude with interval and an explicit LR/BF against -0.20; quantifies which rows identify it (H 56%, L 36% of variance) and its PV leverage (-0.09 mag per +100 km/s).",
+  "Beyond 2604.12587: same likelihood re-tests their 20 Mpc calibrator step with full covariance (+0.081 +- 0.050, global p 0.21) and adds a look-elsewhere-calibrated scan over z_t in [0.004, 0.03] with 20000 null simulations.",
+  "Four PV treatments (VPEC, zCMB with inflated sigma_v, linear-theory correlated velocity covariance, 2MRS reconstruction) with error-model calibration by random splits; grouped PV correlation for duplicate/same-host SNe.",
+  "Inverse-ladder M_B from DESI DR2 BAO + Pantheon+ + Planck r_d and the chi2 cost of forcing a local step to reconcile it."
+ ],
+ "overlap_risks": [
+  "Covariance row-order repair overlaps DataRelease issue #17 (do not claim discovery).",
+  "The PV-c post-hoc z_t ~ 0.013 feature overlaps 2612.12937 (z_t = 0.0126); it is not pre-specified and vanishes under PV-b2.",
+  "The H-only component is close to the intercept test of 2610.31181; our H-only significance (2.0 sigma, PV-a) is lower than theirs and their exact estimator was not reproduced.",
+  "Inverse-ladder M_B values of this kind exist in the literature (not checked here); our number is a recomputation with DESI DR2."
+ ]
+}

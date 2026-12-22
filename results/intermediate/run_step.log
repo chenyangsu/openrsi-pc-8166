@@ -1,0 +1,33 @@
+PRIMARY S2 PV-a grouped repaired czmin=1000 dM=-0.036+-0.036  95%[-0.107,+0.035] dchi2_null= 1.00 dchi2_MP= 20.37 log10BF=-4.21 H0=72.24 nL=43 nH=32
+identifiability: {"C": {"n_rows": 77, "sum_abs_w": 0.7006624774626551, "var_share": 0.0644475367680428}, "F": {"n_rows": 1580, "sum_abs_w": 1.1724082389251418, "var_share": 0.01740092553036974}, "L": {"n_rows": 43, "sum_abs_w": 0.3898625009187867, "var_share": 0.3598195218559559}, "H": {"n_rows": 32, "sum_abs_w": 0.6421129244401134, "var_share": 0.5583320158456315}} PVshare=0.69 lever=-0.090 sd_noL=0.045 sd_noH=0.057
+cov released (published PV indep)      dM=-0.006+-0.033  95%[-0.071,+0.060] dchi2_null= 0.03 dchi2_MP= 33.71 log10BF=-7.31 H0=72.93 nL=43 nH=32
+cov repaired, published PV indep       dM=+0.009+-0.034  95%[-0.058,+0.077] dchi2_null= 0.07 dchi2_MP= 36.94 log10BF=-8.01 H0=73.49 nL=43 nH=32
+PV b1 zCMB sigv=250                    dM=-0.060+-0.036  95%[-0.131,+0.011] dchi2_null= 2.76 dchi2_MP= 14.87 log10BF=-2.63 H0=71.11 nL=45 nH=34
+PV b1 zCMB sigv=350                    dM=-0.079+-0.046  95%[-0.170,+0.012] dchi2_null= 2.90 dchi2_MP=  6.79 log10BF=-0.85 H0=70.59 nL=45 nH=34
+PV b2 zCMB linear LCDM + 150           dM=-0.003+-0.062  95%[-0.124,+0.119] dchi2_null= 0.00 dchi2_MP= 10.18 log10BF=-2.21 H0=73.57 nL=45 nH=34
+PV c 2MRS (Lilow&Nusser) sigv=250      dM=-0.040+-0.037  95%[-0.113,+0.033] dchi2_null= 1.13 dchi2_MP= 18.55 log10BF=-3.78 H0=72.18 nL=43 nH=34
+split S1 (cal by host z)               dM=-0.017+-0.037  95%[-0.090,+0.057] dchi2_null= 0.20 dchi2_MP= 23.97 log10BF=-5.16 H0=72.84 nL=43 nH=32
+split S3 (cal by Cepheid d)            dM=-0.014+-0.037  95%[-0.087,+0.059] dchi2_null= 0.13 dchi2_MP= 24.92 log10BF=-5.38 H0=72.92 nL=43 nH=32
+S1 C-above only (no L, no H)           dM=-0.015+-0.087  95%[-0.185,+0.155] dchi2_null= 0.03 dchi2_MP=  4.56 log10BF=-0.98 H0=73.07 nL=0 nH=0
+cz_min=0                               dM=-0.041+-0.036  95%[-0.112,+0.029] dchi2_null= 1.31 dchi2_MP= 19.41 log10BF=-3.93 H0=72.04 nL=44 nH=37
+cz_min=1500                            dM=-0.021+-0.037  95%[-0.094,+0.051] dchi2_null= 0.32 dchi2_MP= 23.32 log10BF=-4.99 H0=72.68 nL=39 nH=24
+L only (no H)                          dM=+0.066+-0.057  95%[-0.046,+0.178] dchi2_null= 1.33 dchi2_MP= 21.54 log10BF=-4.39 H0=75.81 nL=43 nH=0
+H only (no L)                          dM=-0.089+-0.045  95%[-0.178,-0.000] dchi2_null= 3.88 dchi2_MP=  5.87 log10BF=-0.43 H0=70.58 nL=0 nH=32
+excl. M101,N4424,N4536                 dM=-0.038+-0.036  95%[-0.109,+0.033] dchi2_null= 1.08 dchi2_MP= 19.97 log10BF=-4.10 H0=72.33 nL=43 nH=32
+excl. 3 hosts, PV b1                   dM=-0.062+-0.036  95%[-0.133,+0.010] dchi2_null= 2.88 dchi2_MP= 14.48 log10BF=-2.52 H0=71.20 nL=45 nH=33
+excl. 3 hosts, PV c                    dM=-0.041+-0.037  95%[-0.114,+0.032] dchi2_null= 1.22 dchi2_MP= 18.17 log10BF=-3.68 H0=72.27 nL=43 nH=34
+split S1, PV b1                        dM=-0.055+-0.037  95%[-0.128,+0.019] dchi2_null= 2.14 dchi2_MP= 15.01 log10BF=-2.79 H0=71.34 nL=45 nH=34
+split S1, PV b2                        dM=-0.019+-0.060  95%[-0.135,+0.098] dchi2_null= 0.10 dchi2_MP=  9.28 log10BF=-1.99 H0=73.07 nL=45 nH=34
+split S1, PV c                         dM=-0.024+-0.038  95%[-0.098,+0.049] dchi2_null= 0.43 dchi2_MP= 21.84 log10BF=-4.65 H0=72.65 nL=43 nH=34
+L mass<10 only                         dM=-0.065+-0.039  95%[-0.142,+0.012] dchi2_null= 2.73 dchi2_MP= 11.76 log10BF=-1.96 H0=71.27 nL=23 nH=32
+L mass>=10 only                        dM=-0.048+-0.040  95%[-0.127,+0.032] dchi2_null= 1.39 dchi2_MP= 14.15 log10BF=-2.77 H0=71.93 nL=20 nH=32
+LOO host: dM range [-0.045, -0.019], max|shift|/sig 0.47 (['2006bh']), min dchi2_MP 17.39
+LOSO: dM range [-0.050, -0.025] min dchi2_MP 16.89
+placebo z: [-1.21, -1.78, 0.35, -0.13]
+random split a 1.1452314392821734 56 {'gal_north': -0.55, 'CMB_dipole(l=264,b=48)': -0.02, 'Virgo(l=284,b=74)': -0.55}
+random split b1 1.2713944020188732 59 {'gal_north': -1.33, 'CMB_dipole(l=264,b=48)': -1.14, 'Virgo(l=284,b=74)': -1.33}
+random split b2 0.9977813104286118 59 {'gal_north': -0.33, 'CMB_dipole(l=264,b=48)': 1.08, 'Virgo(l=284,b=74)': -0.33}
+random split c 0.9023905500286292 57 {'gal_north': -0.66, 'CMB_dipole(l=264,b=48)': 0.2, 'Virgo(l=284,b=74)': -0.66}
+2nd-order PV bias a {'spurious_dM_expected': -0.015238949717917002, 'dM_bias_corrected': -0.020991319733690453, 'dchi2_MP_bias_corrected': 24.396462358924605, 'mean_bias_L_rows': 0.047475004711442365, 'mean_bias_H_rows': 0.009797301887683936}
+2nd-order PV bias b1 {'spurious_dM_expected': -0.010818034893579858, 'dM_bias_corrected': -0.04929582228380463, 'dchi2_MP_bias_corrected': 17.336728669118, 'mean_bias_L_rows': 0.05219288386653512, 'mean_bias_H_rows': -0.015022642761124125}
+saved

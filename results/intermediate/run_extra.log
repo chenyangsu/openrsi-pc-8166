@@ -1,0 +1,15 @@
+a 250.0 L only dM=+0.066+-0.057 dchi2_MP=21.54 H0=75.81
+a 250.0 H only dM=-0.089+-0.045 dchi2_MP=5.87 H0=70.58
+b1 250.0 L only dM=-0.019+-0.057 dchi2_MP=10.01 H0=72.50
+b1 250.0 H only dM=-0.071+-0.045 dchi2_MP=7.97 H0=70.80
+b1 350.0 L only dM=-0.027+-0.073 dchi2_MP=5.59 H0=72.32
+b1 350.0 H only dM=-0.092+-0.058 dchi2_MP=3.39 H0=70.19
+b2 250.0 L only dM=+0.027+-0.094 dchi2_MP=5.79 H0=74.59
+b2 250.0 H only dM=-0.011+-0.067 dchi2_MP=7.84 H0=73.31
+c 250.0 L only dM=+0.055+-0.058 dchi2_MP=19.40 H0=75.51
+c 250.0 H only dM=-0.087+-0.046 dchi2_MP=6.00 H0=70.72
+scan b1 350: {'zt_best': 0.006505514895456772, 'dM_best': -0.12096702753483113, 'sdM_best': 0.05047560211669886, 'p_global_T1': 0.07214639268036598, 'p_global_T2': 0.13794310284485775}
+LOO-key a zt=0.0130 base -0.065+-0.030 range [-0.071, -0.058] most infl ['iPTF13ebh']
+LOO-key c zt=0.0130 base -0.092+-0.030 range [-0.098, -0.086] most infl ['2001cz']
+vol bias at best zt c {'zt': 0.013032476150345374, 'spurious_dM': -0.012639808144805188, 'dM_corrected': -0.07973497347888754, 'z_corrected': -2.6433689358166275}
+vol bias at best zt a {'zt': 0.013032476150345374, 'spurious_dM': -0.013764739463047952, 'dM_corrected': -0.05095011906877451, 'z_corrected': -1.6920363859381202}

@@ -1,0 +1,8 @@
+a 250.0 lcdm {'dM_joint': -0.105, 'sdM_joint': 0.025, 'M_joint': -19.287, 'H0_joint': 68.731, 'dchi2_imposing_IL': 6.983, 'dM_local_only': -0.036}
+a 250.0 w0wa {'dM_joint': -0.111, 'sdM_joint': 0.025, 'M_joint': -19.291, 'H0_joint': 68.435, 'dchi2_imposing_IL': 8.46, 'dM_local_only': -0.036}
+b1 350.0 lcdm {'dM_joint': -0.135, 'sdM_joint': 0.027, 'M_joint': -19.263, 'H0_joint': 68.187, 'dchi2_imposing_IL': 2.248, 'dM_local_only': -0.079}
+b1 350.0 w0wa {'dM_joint': -0.143, 'sdM_joint': 0.028, 'M_joint': -19.266, 'H0_joint': 67.836, 'dchi2_imposing_IL': 3.022, 'dM_local_only': -0.079}
+b2 250.0 lcdm {'dM_joint': -0.129, 'sdM_joint': 0.029, 'M_joint': -19.268, 'H0_joint': 68.585, 'dchi2_imposing_IL': 5.298, 'dM_local_only': -0.003}
+b2 250.0 w0wa {'dM_joint': -0.138, 'sdM_joint': 0.029, 'M_joint': -19.27, 'H0_joint': 68.225, 'dchi2_imposing_IL': 6.192, 'dM_local_only': -0.003}
+c 250.0 lcdm {'dM_joint': -0.108, 'sdM_joint': 0.025, 'M_joint': -19.285, 'H0_joint': 68.781, 'dchi2_imposing_IL': 6.332, 'dM_local_only': -0.04}
+c 250.0 w0wa {'dM_joint': -0.114, 'sdM_joint': 0.026, 'M_joint': -19.289, 'H0_joint': 68.478, 'dchi2_imposing_IL': 7.733, 'dM_local_only': -0.04}

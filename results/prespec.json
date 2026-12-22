@@ -1,0 +1,101 @@
+{
+ "problem": "PC-8166 sharp local step in SN Ia absolute magnitude near z=0.01",
+ "written_at": "2026-12-21T23:09:13-0800",
+ "status_at_writing": "No step amplitude (DeltaM) had been estimated on real data. Done before this file: data download and checksums; covariance row-order repair (code/cov_order.py, rows moved within tied-zHD groups, chosen only from variance columns, no fit); R22 linear-system validation (H0=73.04, no step); R22 Cepheid-only host covariance (code/r22_cepheid_only.py). Not yet done: any fit with a step, any fit of low-z residuals, any inverse-ladder fit.",
+ "notation": {
+  "DeltaM": "M_B(beyond z_t) - M_B(below z_t) in mag. Negative = SNe beyond z_t brighter. Hypothesis H_MP (Marra & Perivolaropoulos 2021, arXiv:2102.06012): DeltaM = -0.20 at z_t = 0.01.",
+  "a": "5 log10(H0 / km s^-1 Mpc^-1)",
+  "components": {
+   "C": "77 calibrator light curves: m_b_corr - M_B - CEPH_DIST (Pantheon+ STAT+SYS calibrator block, includes Cepheid host covariance)",
+   "F": "non-calibrator SNe with split redshift x > z_t (Hubble flow; all z up to 2.26)",
+   "L": "non-calibrator SNe with cz_min/c < x <= z_t (low-z Hubble diagram)",
+   "H": "Cepheid-host Hubble diagram: one row per calibrator host with x_host > cz_min/c: CEPH_DIST_h - [5log10((1+zhel)D_C(x_h)c)+25 - a]; covariance C_Ceph (R22 Cepheid-only fit, 37x37) + PV term; cross-covariance with C rows = -C_Ceph[host(c),h]"
+  }
+ },
+ "model": "m_i = M_B + DeltaM * S_i + mu_i ; mu_i = CEPH_DIST for C rows; flat LCDM mu(x_i, zhel_i; a, Om) for F and L rows. Linear GLS in (M_B, DeltaM, a) at fixed Om; Om profiled on grid 0.20..0.45 step 0.005 for data fits; fixed at the null best fit for simulations.",
+ "split_rules": {
+  "S2_primary": "step applies to non-calibrator SNe with x > z_t only; all Cepheid-host SNe use M_B (Cepheid hosts treated as below the transition, as in the H_MP framing). DeltaM identified by L and H only.",
+  "S1_secondary": "calibrator SNe also split by their host redshift x_host (calibrators with x_host > z_t get M_B + DeltaM). Adds a PV-free constraint through Cepheid distances, valid only if Cepheid luminosities are unaffected by the transition.",
+  "S3_secondary": "calibrators split by Cepheid distance: d_Ceph > c z_t / (70 km/s/Mpc)."
+ },
+ "pv_treatments": {
+  "a_published": "x = zHD (Pantheon+ VPEC, 2M++-based); sigma_v = 250 km/s (Pantheon+ m_b_corr_err_VPEC term). Host rows use the host zHD and sigma_v = 250.",
+  "b1_none250": "x = zCMB (no PV correction) for all non-calibrator and host rows; sigma_v = 250 km/s diagonal (VPEC term recomputed from zCMB).",
+  "b1_none350": "as b1 with sigma_v = 350 km/s.",
+  "b2_none_linear": "x = zCMB; PV covariance between all objects with z < 0.1 from linear-theory LCDM (Eisenstein-Hu no-wiggle P(k), Planck-like parameters, f = Om^0.55, sigma8 = 0.81) plus 150 km/s nonlinear diagonal; diagonal 250 km/s for z >= 0.1.",
+  "c_2mrs": "x = cosmological redshift from the Lilow & Nusser (2021) 2MRS CORAS reconstruction (zCMB-based grid, default calibrated growth rate and external bulk flow): solve cz_CMB = 100 r + v_los(r) [r in Mpc/h] for non-calibrators; for hosts evaluate v_los at r = d_Ceph * 0.73; z_cos = (1+zCMB)/(1+v/c)-1. sigma_v = 250 km/s diagonal. Objects outside the grid (r > 190 Mpc/h) keep zHD."
+ },
+ "primary_analysis": {
+  "z_t": 0.01,
+  "split": "S2",
+  "pv": "a_published",
+  "cov_order": "repaired (code/cov_order.py). The as-released order is a co-reported sensitivity; conclusions must hold under both.",
+  "cz_min_km_s": 1000,
+  "estimates": [
+   "DeltaM_hat with 68% and 95% intervals (Gaussian GLS; check profile over Om)",
+   "chi2 difference Delta_chi2_MP = chi2(DeltaM=-0.20) - chi2(DeltaM_hat); p-value from chi2_1",
+   "Delta_chi2_null = chi2(DeltaM=0) - chi2(DeltaM_hat); p-value from chi2_1",
+   "likelihood ratio H_MP vs H_null: ln Lambda = [chi2(0) - chi2(-0.2)]/2; reported as log10 Bayes factor for two simple hypotheses with flat priors on M_B, a (identical determinant terms)",
+   "H0 under each hypothesis"
+  ]
+ },
+ "identifiability": [
+  "GLS weight vector w for DeltaM_hat: sum of |w_i| and variance contribution by component (C, F, L, H) and PV share of Var(DeltaM_hat)",
+  "sigma(DeltaM) when dropping L, dropping H, and (S1) using only calibrators above z_t",
+  "PV leverage: change in DeltaM_hat per +100 km/s coherent velocity added to all objects with x <= z_t (and to all host rows)",
+  "counts of SNe / hosts in each component"
+ ],
+ "scan": {
+  "grid": "z_t = 30 log-spaced values from 0.004 to 0.03 inclusive (covers 20 Mpc ~ z 0.0048 and 0.01)",
+  "statistics": [
+   "T2 = max over grid of (DeltaM_hat/sigma)^2 (two-sided)",
+   "T1 = max over grid of max(0, -DeltaM_hat/sigma)^2 (brighter-beyond, H_MP direction)"
+  ],
+  "null_simulation": "N = 20000 Gaussian draws of the full data vector from N(X beta_null, C_tot) with beta_null the DeltaM=0 best fit at the primary Om; refit on the full grid with the same GLS weights; global p = (1 + #(T_sim >= T_obs)) / (1 + N). Done for primary (S2, PV-a) and for S2 PV-b1.",
+  "local_p": "from chi2_1 at each grid point"
+ },
+ "sensitivity_list": [
+  "cov order: released vs repaired",
+  "PV: a, b1_none250, b1_none350, b2_none_linear, c_2mrs",
+  "split: S2, S1, S3",
+  "cz_min: 0, 1000, 1500 km/s",
+  "components: L+H (primary), L only, H only; S1: C-above only",
+  "leave-one-calibrator-host-out (37 runs): range of DeltaM_hat and max |shift|/sigma",
+  "exclude the three high-leverage hosts of arXiv:2610.31181 (NGC 4424 = SN 2012cg, NGC 4536 = SN 1981B, M101 = SN 2011fe)",
+  "host stellar mass: DeltaM using only L SNe with HOST_LOGMASS < 10 vs >= 10 (H rows kept)",
+  "survey: leave-one-IDSURVEY-out among L SNe",
+  "second-order PV bias: forward simulation with homogeneous volume prior for L objects (true distance drawn from p(d | z_obs) proportional to d^2 N(cz_obs; H0 d, sigma_v)) and Gaussian z scatter given Cepheid distance for H rows; report the mean spurious DeltaM_hat under the null and the bias-corrected DeltaM"
+ ],
+ "negative_controls": [
+  "placebo steps at z_t in {0.05, 0.1, 0.2, 0.4} on the primary likelihood: expect |DeltaM_hat/sigma| < 3",
+  "random splits: 2000 random partitions of the below-z_t objects (L SNe and H hosts, whole SNe/hosts kept together) into two halves; fit an extra offset for one half; SD of the z-scores should lie in [0.85, 1.15]. If outside, re-run the primary with sigma_v on {300, 350, 400, 500} and report the smallest sigma_v with SD within range as the calibrated-error variant."
+ ],
+ "inverse_ladder": {
+  "data": "DESI DR2 BAO Gaussian (CobayaSampler bao_data@bb0c1c9, 13 points) + Pantheon+ uncalibrated (zHD > 0.01, non-calibrators, M_B free) + r_d prior 147.09 +- 0.26 Mpc (Planck 2018 VI Table 2, TT,TE,EE+lowE+lensing)",
+  "models": [
+   "flat LCDM (primary)",
+   "flat w0waCDM (secondary)"
+  ],
+  "output": "M_B^IL with 68% interval; offset M_B^IL - M_B^Ceph where M_B^Ceph is the no-step Pantheon+SH0ES fit (C + F, zHD>0.01); compare with -0.20"
+ },
+ "validation": [
+  "V1: R22 H0 from the official y, L, C (target 73.04 +- 1.04, arXiv:2112.04510)",
+  "V2: Pantheon+SH0ES flat LCDM (C + F with zHD > 0.01, as-released cov) vs the official Pantheon+SH0ES_FlatLambdaCDM chain posterior mean of H0, Om, M"
+ ],
+ "decision_rules": {
+  "support_H_MP": "Only if (i) Delta_chi2_MP < 3.84 and Delta_chi2_null > 3.84 in the primary analysis, (ii) the same holds in at least 80% of the pre-specified PV and subset variants, and (iii) scan global p (T1) < 0.05.",
+  "disfavor_H_MP": "Delta_chi2_MP > 3.84 in the primary analysis; 'strongly disfavored' if > 9 in the primary and > 3.84 in every PV variant.",
+  "inconclusive": "95% interval contains both 0 and -0.20; report the interval width as the identifiability limit.",
+  "any_step_on_grid": "'hint' if global p < 0.05; 'evidence' if global p < 0.0027; otherwise no detected step.",
+  "error_model_check": "If the random-split SD is outside [0.85, 1.15] or a placebo has |z| > 3, the calibrated-error variant is reported next to the primary and conclusions must hold in both."
+ },
+ "amendments": [
+  {
+   "at": "2026-12-21T23:11:13-0800",
+   "before_any_step_fit": true,
+   "reason": "Found after writing the prespec: the Pantheon+ covariance gives the 250 km/s PV term independently to each light curve, so duplicate light curves of one SN and SNe sharing a host or group velocity get uncorrelated PV errors (e.g. 2007on CSP/Swift off-diagonal 0.0068 mag^2 vs PV variance 0.147). For the low-z step test this overstates the PV-limited information.",
+   "change": "All repaired-order PV treatments (a, b1, c) use a PV covariance fully correlated among rows sharing the same zCMB value (same SN, same host, or same Pantheon+ group) and between host (H) rows and L rows with the same zCMB: Cov_PV(i,j) = kappa_i kappa_j sigma_v^2 for same key, kappa(x) = (5/ln10)(1+x)/(c x (1+x/2)). Non-PV redshift error (zHDERR^2 - (250/c)^2, clipped at 0) stays diagonal per row. The exact published covariance (independent PV, repaired order) is reported as variant 'a_published_indep'; the released-order file as 'a_released'. Primary = PV-a with grouped PV correlation, repaired order.",
+   "also": "PV magnitude error confirmed to equal (5/ln10) zHDERR/zHD (1+zHD)/(1+zHD/2) (ratio 0.989-1.010 over non-calibrators)."
+  }
+ ]
+}

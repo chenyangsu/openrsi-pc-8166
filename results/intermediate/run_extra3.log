@@ -1,0 +1,5 @@
+S3 C+F only, d_t=20 Mpc            dM=+0.081+-0.050 dchi2_null=2.67 dchi2(+0.192)=4.99 cal below/above 17/60
+S3 full (C+F+L+H), d_t=20 Mpc      dM=+0.070+-0.048 dchi2_null=2.10 dchi2(+0.192)=6.40 cal below/above 17/60
+S3 C+F only, PV-b1                 dM=+0.079+-0.050 dchi2_null=2.54 dchi2(+0.192)=5.13 cal below/above 17/60
+scan_CF best d=55.8 Mpc dM=-0.116+-0.047 T2=6.01 p_global=0.209
+scan_full best d=84.7 Mpc dM=-0.037+-0.019 T2=3.93 p_global=0.445

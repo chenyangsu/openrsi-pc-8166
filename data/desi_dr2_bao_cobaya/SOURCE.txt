@@ -1,0 +1,5 @@
+source: https://github.com/CobayaSampler/bao_data@bb0c1c9009dc76d1391300e169e8df38fd1096db (files desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_{mean,cov}.txt)
+obtained: local copy of ../PC-15120/data/desi_dr2_bao (downloaded 2026-12-21T05:54:40Z per its SOURCE.txt); copied 2026-12-21; sha256 verified identical to that SOURCE.txt
+67ceea2df0f66cccb8ca8cf8b6c933ff15e5e80fa41af998146c9b78be844f21  SOURCE.txt
+252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509  desi_gaussian_bao_ALL_GCcomb_cov.txt
+9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585  desi_gaussian_bao_ALL_GCcomb_mean.txt

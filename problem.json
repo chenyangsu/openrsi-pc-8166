@@ -1,0 +1,78 @@
+{
+ "id": "PC-008166",
+ "no": 8166,
+ "title": "Is there a sharp local step in Type Ia supernova absolute magnitude?",
+ "summary": "Is there a brightness jump in standardized Type Ia supernovae near redshift 0.01, or do local motions, selection or calibration explain it?",
+ "statement": "Type Ia supernovae are standardized by correcting their peak brightness for light-curve properties. Assume standard distance duality, so luminosity distance equals (1+z)² times angular-diameter distance at redshift z. Compare the absolute B-band magnitude M_B anchored by Cepheid host distances with the M_B inferred from the supernova Hubble diagram and baryon acoustic oscillations using the early-Universe sound horizon. Does the standardized luminosity actually change across a transition near z ≈ 0.01, with the supernovae beyond it brighter by roughly 0.2 magnitudes as needed to reconcile these calibrations? Determine whether the local velocity field, selection or calibration accounts for the apparent offset, and test any proposed physical change in the supernova luminosity against those effects.",
+ "field": "cosmology",
+ "sub": "dark-energy-and-expansion",
+ "also": [
+  "astrophysics",
+  "gravitation"
+ ],
+ "tags": [
+  "Type Ia supernovae",
+  "distance ladder",
+  "absolute magnitude",
+  "peculiar velocities",
+  "baryon acoustic oscillations"
+ ],
+ "type": "explain_phenomenon",
+ "status": "partially_resolved",
+ "recently_solved": false,
+ "year": 2021,
+ "evidence": "E2",
+ "tier": "research_frontier",
+ "checked": "2026-12-05",
+ "sources": [
+  {
+   "title": "Can Distance Duality Violation Save Late-time Solutions to the Hubble Tension?",
+   "venue": "arXiv preprint",
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2607.08654",
+   "role": "posed"
+  },
+  {
+   "title": "[2102.06012] A rapid transition of 𝑮_𝐞𝐟𝐟 at 𝒛_𝒕≃0.01 as a possible solution of the Hubble and growth tensions",
+   "venue": "Physical Review D 104, L021303",
+   "year": 2021,
+   "url": "https://arxiv.org/abs/2102.06012",
+   "role": "posed"
+  },
+  {
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2610.31181",
+   "role": "progress"
+  },
+  {
+   "title": "[2606.20434] The Hubble tension: A decade review",
+   "venue": "Research in Astronomy and Astrophysics 26, 084011",
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2606.20434",
+   "role": "survey"
+  }
+ ],
+ "verification": "expert",
+ "still_open": "Does the standardized luminosity actually change across a transition near z ≈ 0.01, with the supernovae beyond it brighter by roughly 0.2 magnitudes as needed to reconcile these calibrations?",
+ "settled": [
+  {
+   "text": "Under flat ΛCDM, peculiar-velocity correction alone leaves about 4σ tension in the intercept checks. Excluding three high-leverage calibration hosts in the volumetric-bias analysis brings the two check significances below 2σ.",
+   "url": "https://arxiv.org/abs/2610.31181",
+   "locator": "Sec. IV, leave-out check around Fig. 5; see also Sec. V."
+  },
+  {
+   "text": "Sakstein and Desmond use mass and radius data for eight red dwarfs to disfavor specific proposed G steps (4% at 73 Myr and 11% at 130 Myr); this constrains one proposed cause.",
+   "url": "https://arxiv.org/abs/2610.04048",
+   "locator": ""
+  },
+  {
+   "text": "A Pantheon+ fit finds a phenomenological magnitude step near 20 Mpc and a roughly 2% H0 change in several expansion models. The inferred location and calibration effect are different from demonstrating the specific z ≈ 0.01 physical transition.",
+   "url": "https://arxiv.org/abs/2604.12587",
+   "locator": ""
+  }
+ ],
+ "difficulty": 1,
+ "entry_point": "Redo the low-redshift calibration with alternative peculiar-velocity reconstructions and host subsets to see whether the step persists.",
+ "importance": 2,
+ "importance_why": "Would test a proposed local supernova luminosity step, deciding whether this route can resolve the Hubble tension."
+}

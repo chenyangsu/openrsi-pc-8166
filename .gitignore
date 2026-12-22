@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/*/*
+!data/*/SOURCE.txt
+results/intermediate/r22_C.npy
+results/intermediate/stat.npy
+results/intermediate/statsys.npy

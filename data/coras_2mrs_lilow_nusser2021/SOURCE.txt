@@ -1,0 +1,7 @@
+source: Lilow & Nusser 2021 (MNRAS 507, 1557; doi:10.1093/mnras/stab2009) reconstructed 2MRS fields on a 201^3 grid, linked from https://github.com/rlilow/CORAS README (commit 45ab25635aa32869ce207511d556ea257ab8a591), section 'Reconstructed fields on a grid'
+url: https://www.dropbox.com/sh/3nebvt1lskxshtu/AAByegavgA_-l1x118tZkaSAa?dl=0 (redirect to scl/fo/lz2t7x5axsp6irwf2vmnt, dl=1 zip)
+downloaded: 2026-12-21 ~23:01 PST; extracted only cartesian_grid_velocity_zCMB.dat and cartesian_grid_density_zCMB.dat (unzip -j)
+grid: comoving Galactic Cartesian, -200..200 Mpc/h step 2; CMB frame; 5 Mpc/h smoothing; default fsig8_norm=0.405, external bulk (95,-172,28) km/s per CORAS configuration.hpp
+d036da3c63da17a4d7ce5aa594dcc77b07675686eafda96e2e716cd9ecc7e69b  CORAS_data.zip
+5b2782bbd510dba5cc9d54afe9920c4bc46ddca52bf42ebc55db84729c7933cc  cartesian_grid_velocity_zCMB.dat
+44083ced11c5b9578506701aacfc8dac347ae74865e0619a910327cf58965d7f  cartesian_grid_density_zCMB.dat

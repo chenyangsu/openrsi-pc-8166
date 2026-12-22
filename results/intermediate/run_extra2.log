@@ -1,0 +1,6 @@
+b1 sigv 300.0 rms z 1.152
+b1 sigv 350.0 rms z 1.059
+calibrated b1 sigv=350: dM=-0.079+-0.046 dchi2_MP=6.79 | scan best zt=0.0065 dM=-0.121+-0.050 pT1=0.067 pT2=0.135
+b1 sigv 400.0 rms z 1.019
+b1 sigv 500.0 rms z 0.947
+a sigv 300 rms 1.052493003977846

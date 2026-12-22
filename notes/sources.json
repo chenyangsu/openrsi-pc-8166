@@ -1,0 +1,137 @@
+[
+ {
+  "title": "A rapid transition of G_eff at z_t ~ 0.01 as a solution of the Hubble and growth tensions",
+  "authors": "V. Marra, L. Perivolaropoulos",
+  "year": 2021,
+  "venue": "Phys. Rev. D 104, L021303",
+  "url_or_doi": "arXiv:2102.06012; doi:10.1103/PhysRevD.104.L021303",
+  "opened": true,
+  "used_for": "definition of H_MP (z_t ~ 0.01, DeltaM ~ -0.2)"
+ },
+ {
+  "title": "A cosmological intercept tension in local distance ladders",
+  "authors": "H. Dong, M. Biesiada, Z. Cao, S.-J. Wang",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "url_or_doi": "arXiv:2610.31181",
+  "opened": true,
+  "used_for": "prior work (Cepheid-host intercept tension, Manticore PV, N4424/N4536/M101 leave-out); novelty comparison"
+ },
+ {
+  "title": "Impact of the SNe Ia Magnitude Transition at 20 Mpc on Cosmological Parameter Estimation",
+  "authors": "L. Perivolaropoulos, C.-P. Stamou",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "url_or_doi": "arXiv:2604.12587",
+  "opened": true,
+  "used_for": "prior work: 20 Mpc step (M< = -19.398, M> = -19.206); post-hoc re-test in our likelihood"
+ },
+ {
+  "title": "On the homogeneity of SnIa absolute magnitude in the Pantheon+ sample",
+  "authors": "L. Perivolaropoulos, F. Skara",
+  "year": 2023,
+  "venue": "MNRAS 520, 5110",
+  "url_or_doi": "arXiv:2301.01024; doi:10.1093/mnras/stad451",
+  "opened": true,
+  "used_for": "prior work: 20 Mpc step in Pantheon+"
+ },
+ {
+  "title": "A systematic test of redshift-dependent luminosity evolution in Type Ia supernovae",
+  "authors": "J. Hu, C. Wang, Y. Liu, J. Hu",
+  "year": 2026,
+  "venue": "arXiv preprint",
+  "url_or_doi": "arXiv:2612.12937",
+  "opened": true,
+  "used_for": "prior work: LEE-calibrated step templates on zHD > 0.01 (best z_t = 0.0126, A = -0.157, p_FWER = 0.126); overlap check"
+ },
+ {
+  "title": "Can Distance Duality Violation Save Late-time Solutions to the Hubble Tension?",
+  "authors": "Y. Tiwari, U. Upadhyay, S.-J. Wang, V. Poulin",
+  "year": 2026,
+  "venue": "Phys. Rev. D 114, 123501",
+  "url_or_doi": "arXiv:2607.08654; doi:10.1103/2nwh-4rmv",
+  "opened": true,
+  "used_for": "prior-work check only (abstract page; no numbers used)"
+ },
+ {
+  "title": "Alleviating the Hubble Tension with a Local Void and Transitions of the Absolute Magnitude",
+  "authors": "J.-Y. Jia, J.-L. Niu, D.-C. Qiang, H. Wei",
+  "year": 2025,
+  "venue": "Phys. Rev. D 112, 043507",
+  "url_or_doi": "arXiv:2504.13380; doi:10.1103/c1c5-q4yt",
+  "opened": true,
+  "used_for": "prior-work check (abstract page)"
+ },
+ {
+  "title": "Confirming the uniformity of the Hubble flow with Pantheon+ Supernovae",
+  "authors": "X. Shao, C. A. P. Bengaly",
+  "year": 2025,
+  "venue": "Phys. Rev. D 113, 123510",
+  "url_or_doi": "arXiv:2510.19945; doi:10.1103/g5zv-xfrt",
+  "opened": true,
+  "used_for": "prior-work check (abstract page)"
+ },
+ {
+  "title": "The Pantheon+ Analysis: Cosmological Constraints",
+  "authors": "D. Brout, D. Scolnic, B. Popovic, A. G. Riess, J. Zuntz, R. Kessler et al.",
+  "year": 2022,
+  "venue": "ApJ 938, 110",
+  "url_or_doi": "arXiv:2202.04077; doi:10.3847/1538-4357/ac8e04",
+  "opened": true,
+  "used_for": "V2 reference (Om = 0.334 +- 0.018 for flat LCDM, SN only)"
+ },
+ {
+  "title": "A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km/s/Mpc Uncertainty from the Hubble Space Telescope and the SH0ES Team",
+  "authors": "A. G. Riess, W. Yuan, L. M. Macri, D. Scolnic, D. Brout, S. Casertano et al.",
+  "year": 2022,
+  "venue": "ApJL (doi:10.3847/2041-8213/ac5c5b)",
+  "url_or_doi": "arXiv:2112.04510",
+  "opened": true,
+  "used_for": "V1 (H0 = 73.04 +- 1.04, M_B = -19.253 +- 0.027); Table 6 host names (M101 = 2011fe, N4424 = 2012cg, N4536 = 1981B, N3972 = 2011by, N3982 = 1998aq)"
+ },
+ {
+  "title": "Planck 2018 results. VI. Cosmological parameters",
+  "authors": "Planck Collaboration (N. Aghanim et al.)",
+  "year": 2020,
+  "venue": "A&A 641, A6",
+  "url_or_doi": "arXiv:1807.06209; doi:10.1051/0004-6361/201833910",
+  "opened": true,
+  "used_for": "r_drag = 147.09 +- 0.26 Mpc (Table 2, TT,TE,EE+lowE+lensing), inverse-ladder prior"
+ },
+ {
+  "title": "PantheonPlusSH0ES/DataRelease (GitHub), commit 82af1443540fa9e046c317545c9b93cbbad573f8",
+  "authors": "Pantheon+ and SH0ES teams",
+  "year": 2026,
+  "venue": "GitHub data release",
+  "url_or_doi": "https://github.com/PantheonPlusSH0ES/DataRelease",
+  "opened": true,
+  "used_for": "all SN data, STAT+SYS covariance, SH0ES y/L/C matrices, official Pantheon+SH0ES chain"
+ },
+ {
+  "title": "PantheonPlusSH0ES/DataRelease issue #17 (covariance row order); issues #6 and #13 (diagonal errors)",
+  "authors": "J. Meyers (issue #17) and others",
+  "year": 2026,
+  "venue": "GitHub issues",
+  "url_or_doi": "https://github.com/PantheonPlusSH0ES/DataRelease/issues/17",
+  "opened": true,
+  "used_for": "the covariance row-order problem we repair is already reported upstream"
+ },
+ {
+  "title": "CORAS (rlilow/CORAS) README and configuration.hpp, commit 45ab2563",
+  "authors": "R. Lilow",
+  "year": 2021,
+  "venue": "GitHub",
+  "url_or_doi": "https://github.com/rlilow/CORAS",
+  "opened": true,
+  "used_for": "2MRS reconstructed velocity grid (PV treatment c); README points to Lilow & Nusser 2021, MNRAS 507, 1557, doi:10.1093/mnras/stab2009 (paper itself not opened)"
+ },
+ {
+  "title": "CobayaSampler/bao_data, commit bb0c1c9009dc76d1391300e169e8df38fd1096db (desi_bao_dr2)",
+  "authors": "Cobaya maintainers / DESI collaboration data",
+  "year": 2025,
+  "venue": "GitHub",
+  "url_or_doi": "https://github.com/CobayaSampler/bao_data",
+  "opened": true,
+  "used_for": "DESI DR2 BAO Gaussian likelihood (13 points) for the inverse ladder; DESI DR2 paper not opened"
+ }
+]

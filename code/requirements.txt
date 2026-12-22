@@ -1,0 +1,21 @@
+# Python 3.15.2 (uv venv at ../.venv). Exact versions used for all results.
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
+astropy==8.0.3
+astropy-iers-data==0.2026.12.21.0.35.56
+emcee==3.1.6
+pyerfa==2.0.1.5
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.4
+python-dateutil==4.0.0
+pyyaml==6.0.5
+tzdata==2026.6
+# pypdf used only to read the R22 PDF (host-name check), not by the pipeline
+pypdf==7.4.2
